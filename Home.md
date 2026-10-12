@@ -1,1 +1,1 @@
-Welcome to the Untitled wiki!
+Welcome to the NCG wiki!
