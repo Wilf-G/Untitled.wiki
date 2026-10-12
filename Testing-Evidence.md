@@ -4,7 +4,7 @@ testing if each page is working
 testing if the pages display information correctly 
 does the page update when a new event is added 
 # Results
-yes/n
+yes \n
 working 
 info correct 
 events page updates 
